@@ -6,6 +6,9 @@
 
 # Screentest CLI
 
+> [!WARNING]
+> **Abandoned.** screentest-cli is replaced by **[screentest-rust](https://github.com/jeffersongoncalves/screentest-rust)**: the same `screentest` command, `screentest.json` and `SCREENTEST_*` settings as one native `screentest.exe`, no PHP needed to run the CLI. Install it with `scoop bucket add screentest-rust https://github.com/jeffersongoncalves/screentest-rust` then `scoop install screentest-rust`, or download it from its [releases](https://github.com/jeffersongoncalves/screentest-rust/releases). Run `composer global remove jeffersongoncalves/screentest-cli` first so the two `screentest` commands don't clash. This repository is archived and gets no more updates.
+
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-support-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/jeffersongoncalves)
 
 CLI tool for automated screenshot generation of Filament plugins. Generates documentation screenshots in light and dark themes with zero manual effort.
